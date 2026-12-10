@@ -7,4 +7,4 @@
  * <p>
  * System test classes are named after resources with the "IT" suffix.
  */
-package airhacks.qmp.greetings.boundary;
+package airhacks.flightplanner.greetings.boundary;

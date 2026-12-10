@@ -1,4 +1,4 @@
-package airhacks.qmp.greetings.boundary;
+package airhacks.flightplanner.greetings.boundary;
 
 import org.eclipse.microprofile.config.inject.ConfigProperty;
 import org.eclipse.microprofile.rest.client.inject.RestClient;
