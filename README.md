@@ -43,3 +43,5 @@ https://github.com/adamBien/java-cli-app
 https://ongres.com/about-us/
 
 https://speakerdeck.com/ongres/postgres-a-la-carte-dynamic-container-images-with-your-choice-of-extensions
+
+https://github.com/AdamBien/enterprisifier-example
