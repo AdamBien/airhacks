@@ -45,3 +45,5 @@ https://ongres.com/about-us/
 https://speakerdeck.com/ongres/postgres-a-la-carte-dynamic-container-images-with-your-choice-of-extensions
 
 https://github.com/AdamBien/enterprisifier-example
+
+https://jakarta.ee/specifications/restful-ws/4.0/jakarta-restful-ws-spec-4.0.html
