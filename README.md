@@ -47,3 +47,5 @@ https://speakerdeck.com/ongres/postgres-a-la-carte-dynamic-container-images-with
 https://github.com/AdamBien/enterprisifier-example
 
 https://jakarta.ee/specifications/restful-ws/4.0/jakarta-restful-ws-spec-4.0.html
+
+https://www.w3.org/TR/owl2-rdf-based-semantics/
