@@ -51,3 +51,5 @@ https://jakarta.ee/specifications/restful-ws/4.0/jakarta-restful-ws-spec-4.0.htm
 https://www.w3.org/TR/owl2-rdf-based-semantics/
 
 https://www.w3.org/RDF/
+
+https://www.devtalks.ro/agenda/15-day-2#devops-stage
