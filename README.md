@@ -37,3 +37,5 @@ https://github.com/adamBien/zsmith
 https://github.com/adamBien/ebank
 
 https://github.com/adamBien/quarkus-microprofile
+
+https://github.com/adamBien/java-cli-app
