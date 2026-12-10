@@ -18,3 +18,15 @@ airhacks on meetup: https://www.meetup.com/airhacks
 
 # links & resources
 
+https://github.com/AdamBien/claude-code-container
+
+https://constructions.cloud
+
+https://alistairmavin.com/ears/
+
+https://github.com/AdamBien/zeeds/
+
+https://www.rfc-editor.org/info/rfc2119/
+
+https://www.asd-ste100.org
+
