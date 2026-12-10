@@ -1,6 +1,6 @@
-package airhacks.qmp.greetings.boundary;
+package airhacks.flightplanner.greetings.boundary;
 
-import airhacks.qmp.greetings.control.Greeter;
+import airhacks.flightplanner.greetings.control.Greeter;
 import jakarta.enterprise.context.ApplicationScoped;
 import jakarta.inject.Inject;
 import jakarta.ws.rs.Consumes;

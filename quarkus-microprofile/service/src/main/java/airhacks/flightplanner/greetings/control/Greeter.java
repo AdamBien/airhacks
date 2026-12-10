@@ -1,4 +1,4 @@
-package airhacks.qmp.greetings.control;
+package airhacks.flightplanner.greetings.control;
 
 import static java.lang.System.Logger.Level.*;
 
