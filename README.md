@@ -31,3 +31,5 @@ https://jevtypesafeai.com
 https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v21
 
 https://www.graalvm.org/latest/reference-manual/espresso/
+
+https://en.wikipedia.org/wiki/Okapi_BM25
