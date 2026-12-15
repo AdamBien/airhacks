@@ -18,3 +18,6 @@ airhacks on meetup: https://www.meetup.com/airhacks
 
 # links & resources
 
+
+
+https://github.com/AdamBien/claude-code-container/
