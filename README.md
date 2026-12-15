@@ -25,3 +25,5 @@ https://github.com/AdamBien/claude-code-container/
 https://github.com/AdamBien/zllm-scripts
 
 https://swamp-club.com
+
+https://jevtypesafeai.com
