@@ -23,3 +23,5 @@ airhacks on meetup: https://www.meetup.com/airhacks
 https://github.com/AdamBien/claude-code-container/
 
 https://github.com/AdamBien/zllm-scripts
+
+https://swamp-club.com
