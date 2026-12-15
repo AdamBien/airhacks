@@ -29,3 +29,5 @@ https://swamp-club.com
 https://jevtypesafeai.com
 
 https://huggingface.co/StrandsAgents/strands-decider-2B-hobson-v21
+
+https://www.graalvm.org/latest/reference-manual/espresso/
