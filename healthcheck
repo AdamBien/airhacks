@@ -1,0 +1,47 @@
+#!/usr/bin/env -S java --source 25
+
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+
+String name = MethodHandles.lookup().lookupClass().getName();
+String version = "2026-12-15.1";
+URI uri = URI.create("http://localhost:3000");
+Duration timeout = Duration.ofSeconds(5);
+
+int fetchStatus() throws IOException, InterruptedException {
+    try (var client = HttpClient.newBuilder()
+            .connectTimeout(timeout)
+            .followRedirects(HttpClient.Redirect.NORMAL)
+            .build()) {
+        var request = HttpRequest.newBuilder(uri)
+                .timeout(timeout)
+                .GET()
+                .build();
+        return client.send(request, HttpResponse.BodyHandlers.discarding()).statusCode();
+    }
+}
+
+boolean isHealthy(int status) {
+    return status >= 200 && status < 300;
+}
+
+String reason(IOException exception) {
+    var message = exception.getMessage();
+    return message == null ? exception.getClass().getSimpleName() : message;
+}
+
+void main(String... args) throws Exception {
+    IO.println(name + " " + version);
+    try {
+        var status = fetchStatus();
+        if (isHealthy(status)) {
+            IO.println("%s is healthy (HTTP %d)".formatted(uri, status));
+            return;
+        }
+        System.err.println("%s is unhealthy (HTTP %d)".formatted(uri, status));
+    } catch (IOException e) {
+        System.err.println("%s is unreachable: %s".formatted(uri, reason(e)));
+    }
+    System.exit(1);
+}
