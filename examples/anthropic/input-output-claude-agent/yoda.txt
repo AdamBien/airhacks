@@ -1,0 +1,3 @@
+A programming language and a platform, Java is. On billions of devices, it runs. Hmm.
+
+Simple code first, write you should. Optimize it later, always you can, yes. When measured the problem you have, then optimize.

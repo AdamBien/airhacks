@@ -1,0 +1,3 @@
+Java is a programming language and a platform. It runs on billions of devices.
+
+You should write simple code first. You can always optimize it later, when you have measured the problem.
